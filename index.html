@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>💘 Para ti</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Fondo de corazones -->
+    <div id="hearts-layer" aria-hidden="true"></div>
+
+    <main class="card">
+      <header class="top">
+        <span class="pill">14 de Febrero 💌</span>
+        <h1>¿Quieres ser mi Valentine?</h1>
+        <p class="sub">Prometo risas, detalles bonitos y un día especial contigo ✨</p>
+      </header>
+
+      <!-- FOTO (opcional). Si no existe photo.jpg, se oculta sola -->
+      <div class="photoWrap" id="photoWrap">
+        <img id="photo" src="photo.jpg" alt="Foto" />
+      </div>
+
+      <!-- Pantalla principal -->
+      <section class="screen active" id="screen-main">
+        <div class="buttons">
+          <button class="btn yes" id="btn-yes" type="button">Sí 💖</button>
+          <button class="btn no" id="btn-no" type="button">No 🙈</button>
+        </div>
+
+        <div class="toggles">
+          <button class="mini" id="btn-music" type="button">🔈 Música: Off</button>
+          <button class="mini" id="btn-photo" type="button">🖼️ Foto: On</button>
+        </div>
+      </section>
+
+      <!-- Pantalla YES -->
+      <section class="screen" id="screen-yes">
+        <h2>¡¡Siii!! 🥰</h2>
+        <p class="sub">
+          Ok, oficialmente ya eres mi Valentine. <br />
+          Te debo un abrazo (y tu snack favorito) 😌🍫
+        </p>
+        <button class="btn" id="btn-surprise" type="button">Ver sorpresa 🎁</button>
+      </section>
+
+      <!-- Pantalla NO -->
+      <section class="screen" id="screen-no">
+        <h2>¿Segura? 😏</h2>
+        <p class="sub">Piénsalo bien… esta oferta expira en 3… 2… 1…</p>
+        <div class="buttons">
+          <button class="btn yes" id="btn-okay" type="button">Ok sí 💘</button>
+          <button class="btn no" id="btn-stillno" type="button">Aún no 🙃</button>
+        </div>
+      </section>
+
+      <!-- Pantalla STILL NO -->
+      <section class="screen" id="screen-stillno">
+        <h2>Última pregunta 😌</h2>
+        <p class="sub">Si digo “por favor” con ojitos de gatito 🥺… ¿sí?</p>
+        <div class="buttons">
+          <button class="btn yes" id="btn-final-yes" type="button">SÍ 💖</button>
+          <button class="btn no" id="btn-back" type="button">Regresar 🙈</button>
+        </div>
+      </section>
+
+      <!-- Pantalla SORPRESA -->
+      <section class="screen" id="screen-surprise">
+        <h2>Mi plan contigo ✨</h2>
+        <ul class="list">
+          <li>🍽️ Cena / cafecito + Postre (tú eliges)</li>
+          <li>🎬 Tributo a Arjona</li>
+          <li>📸 Una foto juntos para el recuerdo</li>
+        </ul>
+        <p class="footer">PD: Si llegaste hasta aquí… ya no hay vuelta atrás 😎💘</p>
+
+        <button class="btn" id="btn-restart" type="button">Reiniciar 🔁</button>
+      </section>
+    </main>
+
+    <!-- Audio: usa tu voice note -->
+    <audio id="music" src="music.m4a" preload="auto"></audio>
+
+    <!-- Confetti canvas -->
+    <canvas id="confetti" aria-hidden="true"></canvas>
+
+    <script src="app.js"></script>
+  </body>
+</html>
